@@ -1,0 +1,17 @@
+We added a parameterized constructor because a Book should be created with all its required details. A default constructor is only needed if we want to create an empty object and fill values later.
+
+The default toString() method prints the object's memory reference. By overriding it, we can display meaningful book details whenever the object is printed.
+
+
+Real Flow
+Step 1: User enters book details
+Step 2: DAO takes data from object
+Step 3: DAO inserts into database  [Data gets stored permanently] Data gets stored permanently.
+When Reading Data
+
+Why do we create both a Java model class and a MySQL table?
+----------------------------------------------------------
+The MySQL table stores data permanently in the database.
+The Java model class represents that data as an object in the application.
+The DAO layer converts table rows into objects and objects into table rows.
+This follows Object-Oriented Programming principles and makes the code easier to manage and maintain.
