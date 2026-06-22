@@ -40,4 +40,11 @@ public class Librarian extends User {
                 "Librarian can manage users"
         );
     }
+
+    public void viewTransactions() {
+
+        System.out.println(
+                "Librarian can view transactions"
+        );
+    }
 }
